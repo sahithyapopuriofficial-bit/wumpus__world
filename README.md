@@ -242,6 +242,7 @@ while True:
 <img width="1077" height="755" alt="image" src="https://github.com/user-attachments/assets/38925830-debb-4d42-8dce-a66da97a6b48" />
 <img width="350" height="376" alt="image" src="https://github.com/user-attachments/assets/2a41e655-b3ab-42a0-86ee-b5c6d3fd0465" />
 
-
+## RESULT:
+Thus the implementation of the Wumpus World Problem using Propositional Logic is executed successfully.
 
 
